@@ -1,0 +1,11 @@
+{
+  "compilerOptions": {
+    "module": "nodenext", // CommonJS | ESM | NodeNext
+    "target": "es2024", //ESM
+    "moduleResolution": "nodenext", // Resolução de módulos para o Node.js
+    "skipLibCheck": true, // Ignora a verificação de bibliotecas de tipos
+    "strict": true, // Modo estrito de compilação (recomendado)
+    "outDir": "./dist" // Diretório de saída dos arquivos compilados
+  },
+  "include": ["src"] // Inclui todos os arquivos TS no diretório src
+}
